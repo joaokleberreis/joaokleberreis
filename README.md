@@ -1,16 +1,28 @@
-## Hi there 👋
+[perfil-github.md](https://github.com/user-attachments/files/36577553/perfil-github.md)
+# Olá, eu sou o João Kleber 👋
 
-<!--
-**joaokleberreis/joaokleberreis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Foco em **segurança ofensiva**: pentest e segurança de aplicações web.
 
-Here are some ideas to get you started:
+🐍 Estudando **Python** como linguagem principal, além de Linux e redes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Objetivo: atuar como **Security Engineer** e crescer na área de segurança de aplicações.
+
+---
+
+### 📚 Estudando agora
+- Python — lógica, orientação a objetos e automação
+- Fundamentos de Linux (Ubuntu) e redes
+- Fundamentos de segurança
+
+### 🛠️ Ferramentas
+`Python` · `Git` · `Linux` · `VS Code`
+
+### 🌱 Como eu estudo
+Aprendo construindo: cada tema vira um projeto ou um laboratório resolvido, documentado aqui no GitHub.
+
+### 📫 Contato
+- LinkedIn: _(coloque o link do seu perfil aqui)_
+
+---
+
+> "Só testo sistemas meus, laboratórios ou alvos com autorização." — ética em primeiro lugar.

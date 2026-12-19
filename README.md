@@ -21,7 +21,7 @@
 Aprendo construindo: cada tema vira um projeto ou um laboratório resolvido, documentado aqui no GitHub.
 
 ### 📫 Contato
-- LinkedIn: _(coloque o link do seu perfil aqui)_
+- Email: _(kleberjoao2000@gmail.com)_
 
 ---
 
